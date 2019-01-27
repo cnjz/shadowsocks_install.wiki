@@ -12,6 +12,8 @@ TCP BBR 是 Google 于 2016 年发布的，一种避免网络拥塞的算法。�
 
 `ssh root@<host>`
 
+或者 sudu su
+
 这里依然使用 @teddysun 的一键安装脚本，输入以下命令。
 
 `wget --no-check-certificate https://github.com/teddysun/across/raw/master/bbr.sh && chmod +x bbr.sh && ./bbr.sh`
