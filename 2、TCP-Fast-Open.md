@@ -27,3 +27,8 @@
 把其中 “fast_open” 一项的 false 替换成 true。
 
 `"fast_open":true`
+
+
+保存退出。最后，输入以下命令重启 Shadowsocks。
+
+/etc/init.d/shadowsocks restart
