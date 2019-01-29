@@ -6,9 +6,30 @@
 chmod +x shadowsocks.sh
 ./shadowsocks.sh 2>&1 | tee shadowsocks.log``
 
-最后一步输完，你应该会看到下图中内容──是要你为 Shadowsocks 服务设置一个个人密码。
-输好回车后会让你选择一个端口，输入 1–65535 间的数字都行。
-之后可以选择加密方式，这个就看个人喜好了，默认是 aes-256-gcm。
-遵照上图指示，按任意键开始部署 Shadowsocks。这时你什么都不用做，只需要静静地等它运行完就好。结束后就会看到你所部署的 Shadowsocks 的配置信息。
-记住其中黄框中的内容，也就是服务器 IP、服务器端口、你设的密码和加密方式。
+启动脚本
+启动脚本后面的参数含义，从左至右依次为：启动，停止，重启，查看状态。
 
+Shadowsocks-Python 版：
+/etc/init.d/shadowsocks-python start | stop | restart | status
+
+ShadowsocksR 版：
+/etc/init.d/shadowsocks-r start | stop | restart | status
+
+Shadowsocks-Go 版：
+/etc/init.d/shadowsocks-go start | stop | restart | status
+
+Shadowsocks-libev 版：
+/etc/init.d/shadowsocks-libev start | stop | restart | status
+
+各版本默认配置文件
+Shadowsocks-Python 版：
+/etc/shadowsocks-python/config.json
+
+ShadowsocksR 版：
+/etc/shadowsocks-r/config.json
+
+Shadowsocks-Go 版：
+/etc/shadowsocks-go/config.json
+
+Shadowsocks-libev 版：
+/etc/shadowsocks-libev/config.json
