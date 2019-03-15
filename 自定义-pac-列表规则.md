@@ -16,3 +16,8 @@
 `||amazonaws.com`<br />
 `||atom.io`<br />
 `||github.com^`<br />
+
+
+参考：
+https://github.com/shadowsocks/ShadowsocksX-NG/issues/333
+https://adblockplus.org/en/filter-cheatsheet
