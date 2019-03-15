@@ -18,6 +18,6 @@
 `||github.com^`<br />
 
 
-参考：
+参考：<br />
 https://github.com/shadowsocks/ShadowsocksX-NG/issues/333
 https://adblockplus.org/en/filter-cheatsheet
